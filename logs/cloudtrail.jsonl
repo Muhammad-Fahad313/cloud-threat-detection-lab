@@ -1,0 +1,73 @@
+{"eventTime": "2026-12-01T08:04:00Z", "eventName": "DescribeInstances", "userName": "bob", "sourceIPAddress": "203.0.113.11", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T08:26:00Z", "eventName": "DescribeInstances", "userName": "alice", "sourceIPAddress": "203.0.113.10", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T08:50:00Z", "eventName": "ConsoleLogin", "userName": "alice", "sourceIPAddress": "203.0.113.10", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T09:02:00Z", "eventName": "ListBuckets", "userName": "carol", "sourceIPAddress": "203.0.113.12", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T09:03:00Z", "eventName": "ConsoleLogin", "userName": "bob", "sourceIPAddress": "203.0.113.11", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T09:10:00Z", "eventName": "ConsoleLogin", "userName": "carol", "sourceIPAddress": "203.0.113.12", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T09:11:00Z", "eventName": "ConsoleLogin", "userName": "bob", "sourceIPAddress": "203.0.113.11", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T09:14:00Z", "eventName": "ListBuckets", "userName": "carol", "sourceIPAddress": "203.0.113.12", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T09:19:00Z", "eventName": "ListBuckets", "userName": "bob", "sourceIPAddress": "203.0.113.11", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T09:22:00Z", "eventName": "ConsoleLogin", "userName": "bob", "sourceIPAddress": "203.0.113.11", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T09:23:00Z", "eventName": "GetObject", "userName": "carol", "sourceIPAddress": "203.0.113.12", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T09:28:00Z", "eventName": "ListBuckets", "userName": "alice", "sourceIPAddress": "203.0.113.10", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T09:44:00Z", "eventName": "ListBuckets", "userName": "bob", "sourceIPAddress": "203.0.113.11", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T09:45:00Z", "eventName": "GetObject", "userName": "bob", "sourceIPAddress": "203.0.113.11", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T09:46:00Z", "eventName": "ConsoleLogin", "userName": "bob", "sourceIPAddress": "203.0.113.11", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T09:52:00Z", "eventName": "GetObject", "userName": "bob", "sourceIPAddress": "203.0.113.11", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T10:00:00Z", "eventName": "ListBuckets", "userName": "bob", "sourceIPAddress": "203.0.113.11", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T10:00:00Z", "eventName": "ConsoleLogin", "userName": "admin-user", "sourceIPAddress": "198.51.100.7", "awsRegion": "us-east-1", "errorMessage": "Failed authentication", "requestParameters": {}}
+{"eventTime": "2026-12-01T10:01:00Z", "eventName": "ConsoleLogin", "userName": "admin-user", "sourceIPAddress": "198.51.100.7", "awsRegion": "us-east-1", "errorMessage": "Failed authentication", "requestParameters": {}}
+{"eventTime": "2026-12-01T10:02:00Z", "eventName": "ConsoleLogin", "userName": "admin-user", "sourceIPAddress": "198.51.100.7", "awsRegion": "us-east-1", "errorMessage": "Failed authentication", "requestParameters": {}}
+{"eventTime": "2026-12-01T10:03:00Z", "eventName": "ConsoleLogin", "userName": "admin-user", "sourceIPAddress": "198.51.100.7", "awsRegion": "us-east-1", "errorMessage": "Failed authentication", "requestParameters": {}}
+{"eventTime": "2026-12-01T10:04:00Z", "eventName": "ConsoleLogin", "userName": "admin-user", "sourceIPAddress": "198.51.100.7", "awsRegion": "us-east-1", "errorMessage": "Failed authentication", "requestParameters": {}}
+{"eventTime": "2026-12-01T10:05:00Z", "eventName": "ConsoleLogin", "userName": "admin-user", "sourceIPAddress": "198.51.100.7", "awsRegion": "us-east-1", "errorMessage": "Failed authentication", "requestParameters": {}}
+{"eventTime": "2026-12-01T10:06:00Z", "eventName": "ConsoleLogin", "userName": "admin-user", "sourceIPAddress": "198.51.100.7", "awsRegion": "us-east-1", "errorMessage": "Failed authentication", "requestParameters": {}}
+{"eventTime": "2026-12-01T10:07:00Z", "eventName": "ConsoleLogin", "userName": "admin-user", "sourceIPAddress": "198.51.100.7", "awsRegion": "us-east-1", "errorMessage": "Failed authentication", "requestParameters": {}}
+{"eventTime": "2026-12-01T10:08:00Z", "eventName": "DescribeInstances", "userName": "bob", "sourceIPAddress": "203.0.113.11", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T10:09:00Z", "eventName": "ConsoleLogin", "userName": "admin-user", "sourceIPAddress": "198.51.100.7", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T10:20:00Z", "eventName": "DescribeInstances", "userName": "carol", "sourceIPAddress": "203.0.113.12", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T10:48:00Z", "eventName": "ConsoleLogin", "userName": "carol", "sourceIPAddress": "203.0.113.12", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T11:00:00Z", "eventName": "ListBuckets", "userName": "alice", "sourceIPAddress": "203.0.113.10", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T11:04:00Z", "eventName": "GetObject", "userName": "bob", "sourceIPAddress": "203.0.113.11", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T11:06:00Z", "eventName": "ConsoleLogin", "userName": "alice", "sourceIPAddress": "203.0.113.10", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T11:20:00Z", "eventName": "AttachUserPolicy", "userName": "contractor-user", "sourceIPAddress": "198.51.100.20", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {"userName": "contractor-user", "policyArn": "arn:aws:iam::aws:policy/AdministratorAccess"}}
+{"eventTime": "2026-12-01T11:33:00Z", "eventName": "ListBuckets", "userName": "alice", "sourceIPAddress": "203.0.113.10", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T11:56:00Z", "eventName": "ConsoleLogin", "userName": "bob", "sourceIPAddress": "203.0.113.11", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T11:58:00Z", "eventName": "GetObject", "userName": "alice", "sourceIPAddress": "203.0.113.10", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T12:10:00Z", "eventName": "PutBucketAcl", "userName": "bob", "sourceIPAddress": "203.0.113.11", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {"bucketName": "lab-data-bucket", "grantee": "AllUsers"}}
+{"eventTime": "2026-12-01T12:51:00Z", "eventName": "ConsoleLogin", "userName": "carol", "sourceIPAddress": "203.0.113.12", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T12:54:00Z", "eventName": "GetObject", "userName": "alice", "sourceIPAddress": "203.0.113.10", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T13:00:00Z", "eventName": "DeactivateMFADevice", "userName": "contractor-user", "sourceIPAddress": "198.51.100.20", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {"userName": "admin-user"}}
+{"eventTime": "2026-12-01T13:10:00Z", "eventName": "StopLogging", "userName": "contractor-user", "sourceIPAddress": "198.51.100.20", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {"name": "main-trail"}}
+{"eventTime": "2026-12-01T13:21:00Z", "eventName": "ConsoleLogin", "userName": "carol", "sourceIPAddress": "203.0.113.12", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T13:48:00Z", "eventName": "DescribeInstances", "userName": "carol", "sourceIPAddress": "203.0.113.12", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T13:55:00Z", "eventName": "ConsoleLogin", "userName": "carol", "sourceIPAddress": "203.0.113.12", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T14:03:00Z", "eventName": "ConsoleLogin", "userName": "alice", "sourceIPAddress": "203.0.113.10", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T14:10:00Z", "eventName": "ConsoleLogin", "userName": "bob", "sourceIPAddress": "203.0.113.11", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T14:14:00Z", "eventName": "ListBuckets", "userName": "carol", "sourceIPAddress": "203.0.113.12", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T14:21:00Z", "eventName": "GetObject", "userName": "carol", "sourceIPAddress": "203.0.113.12", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T14:25:00Z", "eventName": "GetObject", "userName": "alice", "sourceIPAddress": "203.0.113.10", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T14:44:00Z", "eventName": "GetObject", "userName": "bob", "sourceIPAddress": "203.0.113.11", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T14:47:00Z", "eventName": "GetObject", "userName": "alice", "sourceIPAddress": "203.0.113.10", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T14:47:00Z", "eventName": "ConsoleLogin", "userName": "carol", "sourceIPAddress": "203.0.113.12", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T14:51:00Z", "eventName": "ConsoleLogin", "userName": "alice", "sourceIPAddress": "203.0.113.10", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T15:05:00Z", "eventName": "DescribeInstances", "userName": "bob", "sourceIPAddress": "203.0.113.11", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T15:09:00Z", "eventName": "DescribeInstances", "userName": "alice", "sourceIPAddress": "203.0.113.10", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T15:39:00Z", "eventName": "DescribeInstances", "userName": "bob", "sourceIPAddress": "203.0.113.11", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T15:47:00Z", "eventName": "ListBuckets", "userName": "carol", "sourceIPAddress": "203.0.113.12", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T16:05:00Z", "eventName": "DescribeInstances", "userName": "alice", "sourceIPAddress": "203.0.113.10", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T16:20:00Z", "eventName": "GetObject", "userName": "bob", "sourceIPAddress": "203.0.113.11", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T16:25:00Z", "eventName": "ListBuckets", "userName": "alice", "sourceIPAddress": "203.0.113.10", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T16:28:00Z", "eventName": "GetObject", "userName": "alice", "sourceIPAddress": "203.0.113.10", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T16:28:00Z", "eventName": "DescribeInstances", "userName": "carol", "sourceIPAddress": "203.0.113.12", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T16:39:00Z", "eventName": "ListBuckets", "userName": "carol", "sourceIPAddress": "203.0.113.12", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T16:57:00Z", "eventName": "DescribeInstances", "userName": "carol", "sourceIPAddress": "203.0.113.12", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T17:07:00Z", "eventName": "ConsoleLogin", "userName": "alice", "sourceIPAddress": "203.0.113.10", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T17:09:00Z", "eventName": "GetObject", "userName": "alice", "sourceIPAddress": "203.0.113.10", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T17:24:00Z", "eventName": "ListBuckets", "userName": "alice", "sourceIPAddress": "203.0.113.10", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T17:30:00Z", "eventName": "ListBuckets", "userName": "alice", "sourceIPAddress": "203.0.113.10", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T17:37:00Z", "eventName": "ListBuckets", "userName": "alice", "sourceIPAddress": "203.0.113.10", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T17:39:00Z", "eventName": "ListBuckets", "userName": "bob", "sourceIPAddress": "203.0.113.11", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T17:44:00Z", "eventName": "ListBuckets", "userName": "alice", "sourceIPAddress": "203.0.113.10", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T17:51:00Z", "eventName": "DescribeInstances", "userName": "carol", "sourceIPAddress": "203.0.113.12", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}
+{"eventTime": "2026-12-01T17:56:00Z", "eventName": "GetObject", "userName": "alice", "sourceIPAddress": "203.0.113.10", "awsRegion": "us-east-1", "errorMessage": null, "requestParameters": {}}

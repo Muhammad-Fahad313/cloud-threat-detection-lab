@@ -1,0 +1,72 @@
+[
+  {
+    "id": "ALERT-01",
+    "rule": "Brute force login",
+    "severity": "Critical",
+    "mitre": "T1110",
+    "source": "CloudTrail",
+    "user": "admin-user",
+    "time": "2026-12-01T10:00:00Z",
+    "evidence": "8 failed logins from 198.51.100.7; a successful login followed"
+  },
+  {
+    "id": "ALERT-02",
+    "rule": "Privilege escalation: admin policy attached",
+    "severity": "Critical",
+    "mitre": "T1098",
+    "source": "CloudTrail",
+    "user": "contractor-user",
+    "time": "2026-12-01T11:20:00Z",
+    "evidence": "contractor-user attached AdministratorAccess to contractor-user from 198.51.100.20"
+  },
+  {
+    "id": "ALERT-03",
+    "rule": "Storage bucket made public",
+    "severity": "Critical",
+    "mitre": "T1530",
+    "source": "CloudTrail",
+    "user": "bob",
+    "time": "2026-12-01T12:10:00Z",
+    "evidence": "Bucket lab-data-bucket granted to AllUsers"
+  },
+  {
+    "id": "ALERT-04",
+    "rule": "MFA disabled",
+    "severity": "High",
+    "mitre": "T1556.006",
+    "source": "CloudTrail",
+    "user": "contractor-user",
+    "time": "2026-12-01T13:00:00Z",
+    "evidence": "MFA removed for admin-user by contractor-user from 198.51.100.20"
+  },
+  {
+    "id": "ALERT-05",
+    "rule": "Audit logging stopped",
+    "severity": "Critical",
+    "mitre": "T1562.008",
+    "source": "CloudTrail",
+    "user": "contractor-user",
+    "time": "2026-12-01T13:10:00Z",
+    "evidence": "StopLogging on trail main-trail by contractor-user"
+  },
+  {
+    "id": "ALERT-06",
+    "rule": "Impossible travel",
+    "severity": "High",
+    "mitre": "T1078",
+    "source": "Azure sign-in",
+    "user": "dave@acme.example",
+    "time": "2026-12-01T13:10:00Z",
+    "evidence": "Signed in from PK then RU 10 minutes apart"
+  },
+  {
+    "id": "ALERT-07",
+    "rule": "Password spray",
+    "severity": "High",
+    "mitre": "T1110.003",
+    "source": "Azure sign-in",
+    "user": "6 accounts",
+    "time": "2026-12-01T14:40:00Z",
+    "evidence": "6 different accounts failed login from 192.0.2.50"
+  }
+]

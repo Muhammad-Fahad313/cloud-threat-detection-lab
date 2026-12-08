@@ -1,0 +1,47 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Threat Detection Dashboard</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 24px; background: #f4f6f8; color: #222; }
+h1 { margin-bottom: 4px; }
+.cards { display: flex; gap: 16px; margin: 16px 0; }
+.card { background: #fff; padding: 16px 24px; border-radius: 8px; box-shadow: 0 1px 3px #0002; }
+.card b { font-size: 28px; display: block; }
+.panel { background: #fff; padding: 16px; border-radius: 8px; margin-bottom: 16px; box-shadow: 0 1px 3px #0002; }
+.row { display: flex; align-items: center; margin: 6px 0; }
+.lab { width: 190px; font-size: 14px; }
+.bar { height: 16px; border-radius: 3px; min-width: 2px; max-width: 55%; }
+.val { margin-left: 8px; font-size: 14px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid #ddd; }
+tr.critical td:nth-child(2) { color: #b00020; font-weight: bold; }
+tr.high td:nth-child(2) { color: #d97700; font-weight: bold; }
+</style></head><body>
+<h1>Cloud Threat Detection Dashboard</h1>
+<div>Synthetic AWS CloudTrail and Azure sign-in logs</div>
+<div class="cards">
+  <div class="card"><b>121</b>events</div>
+  <div class="card"><b>14</b>failed events</div>
+  <div class="card"><b>7</b>alerts</div>
+</div>
+<div class="panel"><h3>Alerts by severity</h3><div class="row"><span class="lab">Critical</span><div class="bar" style="width:100%;background:#b00020"></div><span class="val">4</span></div>
+<div class="row"><span class="lab">High</span><div class="bar" style="width:75%;background:#b00020"></div><span class="val">3</span></div></div>
+<div class="panel"><h3>Top event types</h3><div class="row"><span class="lab">SignIn</span><div class="bar" style="width:100%;background:#2a6fdb"></div><span class="val">48</span></div>
+<div class="row"><span class="lab">ConsoleLogin</span><div class="bar" style="width:54%;background:#2a6fdb"></div><span class="val">26</span></div>
+<div class="row"><span class="lab">ListBuckets</span><div class="bar" style="width:35%;background:#2a6fdb"></div><span class="val">17</span></div>
+<div class="row"><span class="lab">GetObject</span><div class="bar" style="width:29%;background:#2a6fdb"></div><span class="val">14</span></div>
+<div class="row"><span class="lab">DescribeInstances</span><div class="bar" style="width:25%;background:#2a6fdb"></div><span class="val">12</span></div>
+<div class="row"><span class="lab">StopLogging</span><div class="bar" style="width:2%;background:#2a6fdb"></div><span class="val">1</span></div>
+<div class="row"><span class="lab">PutBucketAcl</span><div class="bar" style="width:2%;background:#2a6fdb"></div><span class="val">1</span></div>
+<div class="row"><span class="lab">DeactivateMFADevice</span><div class="bar" style="width:2%;background:#2a6fdb"></div><span class="val">1</span></div></div>
+<div class="panel"><h3>Top source IPs by failed events</h3><div class="row"><span class="lab">198.51.100.7</span><div class="bar" style="width:100%;background:#d97700"></div><span class="val">8</span></div>
+<div class="row"><span class="lab">192.0.2.50</span><div class="bar" style="width:75%;background:#d97700"></div><span class="val">6</span></div></div>
+<div class="panel"><h3>Alerts</h3>
+<table><tr><th>ID</th><th>Severity</th><th>Rule</th><th>User</th><th>Time</th><th>MITRE</th></tr>
+<tr class='critical'><td>ALERT-01</td><td>Critical</td><td>Brute force login</td><td>admin-user</td><td>2026-12-01T10:00:00Z</td><td>T1110</td></tr>
+<tr class='critical'><td>ALERT-02</td><td>Critical</td><td>Privilege escalation: admin policy attached</td><td>contractor-user</td><td>2026-12-01T11:20:00Z</td><td>T1098</td></tr>
+<tr class='critical'><td>ALERT-03</td><td>Critical</td><td>Storage bucket made public</td><td>bob</td><td>2026-12-01T12:10:00Z</td><td>T1530</td></tr>
+<tr class='high'><td>ALERT-04</td><td>High</td><td>MFA disabled</td><td>contractor-user</td><td>2026-12-01T13:00:00Z</td><td>T1556.006</td></tr>
+<tr class='critical'><td>ALERT-05</td><td>Critical</td><td>Audit logging stopped</td><td>contractor-user</td><td>2026-12-01T13:10:00Z</td><td>T1562.008</td></tr>
+<tr class='high'><td>ALERT-06</td><td>High</td><td>Impossible travel</td><td>dave@acme.example</td><td>2026-12-01T13:10:00Z</td><td>T1078</td></tr>
+<tr class='high'><td>ALERT-07</td><td>High</td><td>Password spray</td><td>6 accounts</td><td>2026-12-01T14:40:00Z</td><td>T1110.003</td></tr></table></div>
+</body></html>
